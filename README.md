@@ -1,4 +1,10 @@
-# DLSS5 FOR PS5
+![REMOTE PLAY VIDEO LAB — WEBGL 2  /  LOCAL VIDEO PROCESSING](docs/media/portfolio-cover.svg)
+
+# #a8abff
+
+DLSS5 FOR PS5 — Unofficial Remote Play Video Enhancer
+
+An independent PC-side experiment in WebGL 2 upscaling, sharpening, and side-by-side comparison for Remote Play and capture-card video. Processing runs locally. This project has no affiliation with Sony or NVIDIA.
 
 ![DLSS5 FOR PS5: unofficial PC video enhancement, local processing and no model downloads](assets/project-banner.svg)
 
